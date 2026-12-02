@@ -1,0 +1,102 @@
+\documentclass[20pt,aspectratio=169]{beamer}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage{url}
+
+\geometry{paperwidth=200mm,paperheight=112.5mm}
+\setbeamersize{text margin left=13mm,text margin right=13mm}
+\definecolor{Tinta}{HTML}{14283D}
+\definecolor{AzulAcademico}{HTML}{155492}
+\definecolor{Fondo}{HTML}{FBFCFE}
+\definecolor{Linea}{HTML}{D6E4F1}
+\definecolor{AzulClaro}{HTML}{BFDDF6}
+
+\setbeamercolor{normal text}{fg=Tinta,bg=Fondo}
+\setbeamercolor{structure}{fg=AzulAcademico}
+\setbeamercolor{frametitle}{fg=Tinta,bg=Fondo}
+\setbeamercolor{bibliography item}{fg=AzulAcademico}
+\setbeamercolor{bibliography entry author}{fg=Tinta}
+\setbeamercolor{bibliography entry title}{fg=Tinta}
+\setbeamercolor{bibliography entry location}{fg=Tinta}
+\setbeamercolor{bibliography entry note}{fg=Tinta}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{bibliography item}[text]
+\setbeamertemplate{itemize item}{\raise0.24ex\hbox{\color{AzulAcademico}\rule{0.42em}{0.42em}}}
+\setbeamerfont{frametitle}{series=\bfseries,size=\fontsize{30}{34}\selectfont}
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \vspace{5mm}
+  \begin{beamercolorbox}[wd=\textwidth]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle\par
+    \vspace{2mm}{\color{Linea}\rule{\textwidth}{0.55pt}}\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{%
+    \hskip13mm
+    \color{AzulAcademico}\fontsize{12}{14}\selectfont
+    ISR-401 \hfill \insertframenumber\hskip13mm
+  }%
+  \vskip4mm
+}
+\newcommand{\textoexposicion}{\fontsize{23}{27}\selectfont}
+\newcommand{\textoreferencia}{\fontsize{18.5}{20.5}\selectfont}
+
+
+\title{Técnicas de elicitación y herramientas de apoyo}
+\author{Tahiny Mel Chavarría Cuenca, Robinson y Allan}
+\institute{Ingeniería de Requerimientos (ISR-401)}
+% Sustituir por la fecha confirmada de exposición.
+\date{Fecha por confirmar}
+
+
+\begin{document}
+\nocite{guia01,guia02,guia03,guia04,guia05,guia06,guia07,guia08,guia09,guia10}
+
+{
+\setbeamercolor{background canvas}{bg=Tinta}
+\begin{frame}[plain,label=portada]
+  \color{white}
+  {\color{AzulClaro}\fontsize{20}{24}\selectfont\bfseries GA-EXP-01 · UTEQ\par}
+  \vspace{3mm}
+  {\color{AzulClaro}\rule{21mm}{1.1pt}\par}
+  \vspace{4mm}
+  {\fontsize{37}{40}\selectfont\bfseries\inserttitle\par}
+  \vspace{3mm}
+  {\color{AzulClaro}\fontsize{23}{28}\selectfont Proyecto SGMC · Caja de Ahorros 7 Colinas\par}
+  \vspace{7mm}
+  {\fontsize{20}{25}\selectfont
+    \insertauthor\par
+    \insertinstitute\par
+    \insertdate\par}
+\end{frame}
+}
+
+
+\begin{frame}[label=agenda]{Agenda}
+  \textoexposicion
+  \begin{enumerate}
+    \item Técnicas de elicitación
+    \item Claude y Taiga
+    \item Demostración y recomendación
+  \end{enumerate}
+\end{frame}
+
+\input{secciones/01_tecnicas}
+\input{secciones/02_herramientas}
+\input{secciones/03_demo_recomendacion}
+\input{secciones/00_declaracion_ia}
+
+\section{Referencias}
+\begin{frame}[t,allowframebreaks=0.96]{Referencias}
+  \textoreferencia
+  \setbeamerfont{bibliography entry author}{size=\textoreferencia}
+  \setbeamerfont{bibliography entry title}{size=\textoreferencia}
+  \setbeamerfont{bibliography entry location}{size=\textoreferencia}
+  \setbeamerfont{bibliography entry note}{size=\textoreferencia}
+  \interlinepenalty=10000
+  \bibliographystyle{IEEEtran}
+  \bibliography{referencias,refs_robinson,refs_mel,refs_allan}
+\end{frame}
+
+\end{document}
