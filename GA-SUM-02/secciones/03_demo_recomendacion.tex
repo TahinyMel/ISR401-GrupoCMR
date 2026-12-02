@@ -1,16 +1,78 @@
 \section{Demostración y recomendación}
-\begin{frame}[label=demo-recomendacion]{Recorrido de la demostración}
-  \textoexposicion
-  \begin{enumerate}
-    \item Seleccionar un artefacto anonimizado del SGMC.
-    \item Obtener requisitos candidatos con Claude.
-    \item Verificar cada requisito contra el artefacto.
-    \item Registrar los requisitos verificados en Taiga.
-  \end{enumerate}
+
+\begin{frame}[label=demo-objetivo]{Objetivo de la demostración y artefacto}
+  \fontsize{18.5}{22}\selectfont
+  \textbf{Objetivo.} Mostrar cómo Claude apoya la elaboración de un artefacto de elicitación a partir de fragmentos anonimizados del PFC.\par\medskip
+  \textbf{Artefacto.} Guion semiestructurado para el Comité de crédito (P1/S02) y 8 a 10 requisitos candidatos con su fuente en el PFC.\par\medskip
+  \textbf{Justificación.} El encargo identifica la sección 5.3 como pendiente de guion; falta cotejar el texto y la página en TA-PFC-E1.
 \end{frame}
 
-\begin{frame}[label=recomendacion]{Recomendación para el SGMC}
-  \textoexposicion
-  Combinar entrevistas sobre decisiones de crédito con observación de las rutinas de revisión.\par\medskip
-  Verificar cada borrador generado con Claude y conservar su fuente al incorporarlo al backlog de Taiga.
+\begin{frame}[label=demo-entrada]{Entrada: fragmentos anonimizados}
+  \fontsize{18.5}{21.5}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \textbf{Fuentes}
+      \begin{itemize}
+        \item Sección 1: problema.
+        \item Sección 2.2: objetivos.
+        \item Sección 2.3: alcance, exclusiones y restricciones.
+        \item Cuadro 3: P1.
+        \item Cuadro 4: S02.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \textbf{Protección}
+      \begin{itemize}
+        \item Solo roles y códigos P1/P3.
+        \item Organización: «organización estudiada».
+        \item Excluir nombres, cédulas, montos y contactos.
+        \item Excluir consentimientos firmados.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  \textbf{Fuente no disponible:} TA-PFC-E1; páginas sin verificar.
+\end{frame}
+
+\begin{frame}[label=demo-proceso]{Proceso: prompt utilizado}
+  \fontsize{18.5}{21.5}\selectfont
+  \textbf{Prompt preparado para Claude}\par
+  Analiza solo los fragmentos anonimizados del TA-PFC-E1. Genera un guion semiestructurado para P1 (Comité de crédito, S02) y 8 a 10 requisitos candidatos. Cada requisito debe incluir ID, enunciado y «Fuente en el PFC» (sección o cuadro y página exactos). No inventes datos, reglas ni páginas; si falta respaldo, escribe «no especificado en el PFC». Distingue hecho, inferencia y propuesta. Respeta alcance, exclusiones y restricciones. Excluye nombres, cédulas, montos, contactos y consentimientos. No declares los candidatos validados.
+\end{frame}
+
+\begin{frame}[label=demo-salida]{Salida: productos esperados}
+  \fontsize{18.5}{22}\selectfont
+  \textbf{A. Guion.} Preguntas semiestructuradas para la sesión P1/S02, derivadas de las fuentes suministradas.\par\medskip
+  \textbf{B. Requisitos.} Lista de 8 a 10 candidatos; cada uno conservará el campo «Fuente en el PFC».\par\medskip
+  \textbf{Evidencia real.} Captura de Claude: pendiente de incorporar.\par
+  Versión: pendiente. Fecha: pendiente.\par\medskip
+  \textbf{Estado:} Claude todavía no se ha ejecutado; no se atribuye ninguna salida a la herramienta.
+\end{frame}
+
+\begin{frame}[label=demo-verificacion]{Verificación contra las fuentes del PFC}
+  \fontsize{18.5}{21.5}\selectfont
+  \begin{enumerate}
+    \item Fuente y página comprobables en cada requisito.
+    \item Correspondencia semántica con el fragmento original.
+    \item Respeto al alcance, exclusiones y restricciones.
+    \item Ausencia de reglas o datos sin respaldo.
+    \item Conservación de la anonimización.
+  \end{enumerate}
+  \vspace{1mm}
+  \textbf{Resultado:} pendiente de ejecutar Claude y cotejar su salida con el PDF original.
+\end{frame}
+
+\begin{frame}[label=recomendacion]{Recomendación para el PFC}
+  \fontsize{18.5}{21.5}\selectfont
+  \textbf{Recomendación propuesta.} Preparar el guion para P1/S02 y usar Claude solo como apoyo de redacción. Revisar cada pregunta y requisito contra el PFC y validar las necesidades con el interesado antes de incorporarlas al proyecto.\par\medskip
+  \textbf{Razón 1.} Según el encargo, la sección 5.3 deja pendiente el guion de entrevista.\par\medskip
+  \textbf{Razón 2.} Según la identificación suministrada, el Cuadro 3 registra a P1 y el Cuadro 4 asocia a ese interesado con S02.\par\medskip
+  \textit{Cotejo literal y páginas pendientes por falta de TA-PFC-E1.}
+\end{frame}
+
+\begin{frame}[label=demo-riesgo]{Riesgo y mitigación}
+  \fontsize{18.5}{22}\selectfont
+  \textbf{Riesgo.} Claude podría proponer reglas o requisitos plausibles que no estén respaldados por el PFC.\par\medskip
+  \textbf{Mitigación.} Exigir una fuente exacta por requisito; contrastarla con el PDF; descartar lo no respaldado o marcarlo «no especificado en el PFC»; y someter el guion a revisión humana antes de utilizarlo.\par\medskip
+  \textbf{Evidencia.} Conservar captura real con herramienta, versión y fecha, más la matriz de verificación.
 \end{frame}
