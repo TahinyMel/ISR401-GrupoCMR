@@ -5,7 +5,7 @@
   \textbf{Artefacto:} guion de entrevista para el Comité de crédito (P1), sesión S02.\par\medskip
   \textbf{Objetivo:} elaborar preguntas y requisitos candidatos a partir de fragmentos anonimizados del PFC.\par\medskip
   \textbf{Ejecución:} Sonnet 5.5, plan Free, esfuerzo Medio; 1 de diciembre de 2026, 23:00 (Ecuador).\par\medskip
-  \textbf{Estado:} resultados preliminares, pendientes de validación.
+  \textbf{Exposición en vivo:} 2 de diciembre de 2026 (fecha informada). Resultados no validados.
 \end{frame}
 
 \begin{frame}[label=demo-entrada]{Entrada: fragmentos del PFC}
@@ -15,7 +15,7 @@
       \raggedright
       Problema y objetivos (pp. 1--2). Alcance y restricciones (p. 2). P1/S02 (pp. 9--10).
       \par\medskip
-      \textbf{Extracto de evidencia.}
+      \textbf{Extracto de la corrida registrada.}
     \end{column}
     \begin{column}{0.64\textwidth}
       \centering
@@ -33,7 +33,7 @@
       \raggedright
       Entrada exclusiva, fuentes por candidato y exclusiones del alcance. Sin reglas crediticias inventadas.
       \par\medskip
-      \textbf{Extracto de evidencia.}
+      \textbf{Extracto de la corrida registrada.}
     \end{column}
     \begin{column}{0.64\textwidth}
       \centering
@@ -51,7 +51,7 @@
       \raggedright
       Objetivo de S02, nueve preguntas, repreguntas e intención. Fuentes documentales por pregunta.
       \par\medskip
-      \textbf{Extracto de evidencia.}
+      \textbf{Extracto de la corrida registrada.}
     \end{column}
     \begin{column}{0.64\textwidth}
       \centering
@@ -69,7 +69,7 @@
       \raggedright
       Diez candidatos (RC-01 a RC-10). Incluyen fuente, estado y observaciones. No validados.
       \par\medskip
-      \textbf{Extracto de evidencia.}
+      \textbf{Extracto de la corrida registrada.}
     \end{column}
     \begin{column}{0.64\textwidth}
       \centering
@@ -87,7 +87,7 @@
       \raggedright
       Vacíos sobre estados, reglas de evaluación, excepciones y permisos. Pendientes de aclaración.
       \par\medskip
-      \textbf{Extracto de evidencia.}
+      \textbf{Extracto de la corrida registrada.}
     \end{column}
     \begin{column}{0.64\textwidth}
       \centering
@@ -98,35 +98,107 @@
   {\fontsize{18}{20}\selectfont Fuente: Claude, Sonnet 5.5, 01/12/2026 (fecha registrada).}
 \end{frame}
 
-% Marcos provisionales del COMMIT 1, conservados sin activar.
-% Actualizar y habilitar exclusivamente en el COMMIT 3.
-\iffalse
-\begin{frame}[label=demo-verificacion]{Verificación contra las fuentes del PFC}
+
+\begin{frame}[label=demo-verificacion]{Verificación: registro y alcance}
+  \fontsize{20}{24}\selectfont
+  \textbf{Salida de Claude.} Diez candidatos: cinco respaldados y cinco incompletos.\par\medskip
+  \textbf{Cotejo posterior (02/12/2026).} Se revisaron fuente, alcance, atomicidad y datos por confirmar.\par\medskip
+  La matriz histórica de la exposición no se conserva en el repositorio. Los conteos de esta revisión no se atribuyen a la demostración en vivo.
+\end{frame}
+
+\begin{frame}[label=demo-conteos]{Resultados del cotejo posterior}
+  \fontsize{20}{24}\selectfont
+  \begin{tabular}{@{}lr@{}}
+    \textbf{Aceptados como candidatos} & 3\\
+    \textbf{Corregidos (ajuste propuesto)} & 3\\
+    \textbf{Descartados} & 0\\
+    \textbf{Por confirmar} & 4\\\hline
+    \textbf{Total} & 10
+  \end{tabular}\par\medskip
   \fontsize{18.5}{21.5}\selectfont
-  \begin{enumerate}
-    \item Fuente y página comprobables en cada requisito.
-    \item Correspondencia semántica con el fragmento original.
-    \item Respeto al alcance, exclusiones y restricciones.
-    \item Ausencia de reglas o datos sin respaldo.
-    \item Conservación de la anonimización.
-  \end{enumerate}
+  RC-05 y RC-08 agrupan capacidades; RC-09 mezcla una necesidad de registro con una meta del piloto.\par\smallskip
+  Ningún candidato está validado con la organización.
+\end{frame}
+
+\begin{frame}[label=taiga-epica]{Taiga: épica del SGMC}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.36\textwidth}
+      \raggedright EP-01: Solicitud y expediente. La captura muestra la épica sin descripción ni historias relacionadas.
+    \end{column}
+    \begin{column}{0.62\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=51mm,keepaspectratio]{figuras/taiga_02_epica.png}
+    \end{column}
+  \end{columns}
   \vspace{1mm}
-  \textbf{Resultado:} pendiente de ejecutar Claude y cotejar su salida con el PDF original.
+  {\fontsize{18}{20}\selectfont Fuente: Taiga (versión no visible); evidencia recibida 02/12/2026.}
 \end{frame}
 
-\begin{frame}[label=recomendacion]{Recomendación para el PFC}
-  \fontsize{18.5}{21.5}\selectfont
-  \textbf{Recomendación propuesta.} Preparar el guion para P1/S02 y usar Claude solo como apoyo de redacción. Revisar cada pregunta y requisito contra el PFC y validar las necesidades con el interesado antes de incorporarlas al proyecto.\par\medskip
-  \textbf{Razón 1.} Según el encargo, la sección 5.3 deja pendiente el guion de entrevista.\par\medskip
-  \textbf{Razón 2.} Según la identificación suministrada, el Cuadro 3 registra a P1 y el Cuadro 4 asocia a ese interesado con S02.\par\medskip
-  \textit{Cotejo literal y páginas pendientes por falta de TA-PFC-E1.}
+\begin{frame}[label=taiga-historia]{Taiga: historia de usuario}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.36\textwidth}
+      \raggedright Historia \#3: gestión crediticia. El texto expresa una necesidad general; no se observa fuente ni criterio de aceptación.
+    \end{column}
+    \begin{column}{0.62\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=51mm,keepaspectratio]{figuras/taiga_03_historia_usuario.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Taiga (versión no visible); evidencia recibida 02/12/2026.}
 \end{frame}
 
-\begin{frame}[label=demo-riesgo]{Riesgo y mitigación}
-  \fontsize{18.5}{22}\selectfont
-  \textbf{Riesgo.} Claude podría proponer reglas o requisitos plausibles que no estén respaldados por el PFC.\par\medskip
-  \textbf{Mitigación.} Exigir una fuente exacta por requisito; contrastarla con el PDF; descartar lo no respaldado o marcarlo «no especificado en el PFC»; y someter el guion a revisión humana antes de utilizarlo.\par\medskip
-  \textbf{Evidencia.} Conservar captura real con herramienta, versión y fecha, más la matriz de verificación.
+\begin{frame}[label=taiga-backlog]{Taiga: planificación Scrum}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.36\textwidth}
+      \raggedright Sprint 01: 2--16 de diciembre. Dos historias asignadas; backlog sin historias pendientes de asignación.
+    \end{column}
+    \begin{column}{0.62\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=51mm,keepaspectratio]{figuras/taiga_04_backlog.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Taiga (versión no visible); evidencia recibida 02/12/2026.}
 \end{frame}
 
-\fi
+\begin{frame}[label=taiga-tablero]{Taiga: tablero del sprint}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.36\textwidth}
+      \raggedright 20 puntos definidos, 0 completados y 0 tareas abiertas o cerradas. No acredita implementación.
+    \end{column}
+    \begin{column}{0.62\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=51mm,keepaspectratio]{figuras/taiga_06_tablero_scrum.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Taiga (versión no visible); evidencia recibida 02/12/2026.}
+\end{frame}
+
+\begin{frame}[label=recomendacion]{Recomendación técnica posterior}
+  \fontsize{20}{24}\selectfont
+  Usar Claude como apoyo para preparar la entrevista de P1/S02, no como fuente de requisitos aprobados \cite{guia02,guia07}.\par\medskip
+  \textbf{Razón 1.} El PFC registra el guion pendiente de confirmación (\S5.3, p. 11).\par\medskip
+  \textbf{Razón 2.} P1 necesita aclarar información, criterios y excepciones (Cuadros 3 y 4, pp. 9--10).\par\smallskip
+  Validar los candidatos con los roles responsables antes de gestionarlos en Taiga.
+\end{frame}
+
+\begin{frame}[label=demo-riesgo]{Riesgo y mitigación: revisión posterior}
+  \fontsize{20}{24}\selectfont
+  \textbf{Riesgo.} Proponer reglas crediticias sin respaldo o interpretar una meta como requisito obligatorio.\par\medskip
+  \textbf{Mitigación.} Contrastar cada candidato con su fuente y aclarar estados, reglas y permisos con la organización.\par\medskip
+  \textbf{Privacidad.} Usar entradas anonimizadas; revisar la configuración del servicio antes de nuevas corridas \cite{guia09}.
+\end{frame}
+
+\begin{frame}[label=demo-cierre]{Cierre de la demostración}
+  \fontsize{20}{24}\selectfont
+  El guion orienta la entrevista de P1. Los candidatos requieren validación con los interesados.\par\medskip
+  Claude apoya el análisis; Taiga ilustra la planificación. Falta documentar la relación RC--HU.\par\medskip
+  Se conservan la salida literal y 14 capturas. No se grabó video de respaldo.
+\end{frame}
+

@@ -106,3 +106,7 @@
 2. La sección 1 declara que falta vincular el pasaje del registro de la entrevista que respalda el problema.
 3. La sección 5.3 declara el guion de entrevista como pendiente.
 4. Antes de enviar, confirmar que no queden nombres de personas, de la organización ni de su ubicación en este archivo.
+
+## Nota de cotejo posterior — 02/12/2026
+
+Se contrastaron los fragmentos con el texto extraído del TA-PFC-E1, pp. 1, 2 y 9–11, disponible en los materiales del proyecto. Se comprobaron los objetivos del piloto, el alcance, las exclusiones, las restricciones, la fila P1, la sesión S02 y la anotación de §5.3. Las sustituciones de la organización, ubicación y responsable de sesión concuerdan con las partes identificables de la fuente. Hay diferencias de presentación (puntuación de encabezados, saltos de línea y marcas Markdown), no de contenido sustantivo en los pasajes cotejados. No se modifica la entrada histórica. El archivo PDF original no se incorpora al repositorio. Este cotejo posterior no acredita la revisión de privacidad previa ni la identidad íntegra del mensaje enviado a Claude. El apartado de observaciones conserva la discrepancia del código del consentimiento reportada en la entrada; no se consultó aquí el formulario anexo para confirmarla.

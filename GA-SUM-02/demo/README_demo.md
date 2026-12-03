@@ -1,27 +1,49 @@
 # Demostración de Claude aplicada al SGMC
 
-La demostración apoya la elaboración de un guion de entrevista semiestructurada para P1 (Comité de crédito), sesión S02, y la propuesta de requisitos candidatos con fuentes en el TA-PFC-E1.
+En GA-EXP-01, la demostración de Claude se orientó a preparar un guion de entrevista semiestructurada para el Comité de crédito (P1), sesión S02, y proponer requisitos candidatos a partir del PFC TA-PFC-E1. El objetivo es apoyar la elicitación y el análisis sin delegar la validación en la IA.
 
-## Materiales y estado
+## Organización
 
 | Ruta | Contenido |
 |---|---|
-| `entrada/fragmentos_PFC.md` | Fragmentos anonimizados y localizadores aportados para la ejecución. Sustituye el inventario provisional de extracción. |
-| `entrada/checklist_anonimizacion.md` | Procedimiento de anonimización del material. |
-| `prompt.md` | Instrucción preparada, matriz de evaluación y procedimiento de reproducción. |
-| `salida/registro_ejecucion.md` | Datos de ejecución, incidencias, limitaciones y referencia a las capturas. |
-| `salida/salida_claude_2026-12-01.md` | Respuesta recibida, conservada sin modificaciones. |
-| `checklist_integridad_G2_G4_G5.md` | Control documental de preparación y evidencias. |
-| `../figuras/claude_*.png` | Ocho capturas de entrada, proceso, salida y modelo. |
-| `../secciones/03_demo_recomendacion.tex` | Láminas con extractos de las evidencias. |
-| `verificacion/` | Reservado para el contraste de los resultados con las fuentes y las observaciones posteriores. |
+| `entrada/fragmentos_PFC.md` | Entrada anonimizada, localizadores y nota de cotejo posterior. |
+| `entrada/checklist_anonimizacion.md` | Procedimiento de revisión de datos personales. |
+| `prompt.md` | Instrucción preparada conservada, matriz de diseño y límites de reproducibilidad. |
+| `salida/registro_ejecucion.md` | Configuración, fecha de la corrida, incidencias y atribución de las ocho capturas. |
+| `salida/salida_claude_2026-12-01.md` | Respuesta literal recibida; no se corrige ni se reemplaza. |
+| `verificacion/matriz_verificacion.md` | Cotejo documental posterior de los diez candidatos; no es la matriz histórica de la exposición. |
+| `checklist_integridad_G2_G4_G5.md` | Control de integridad y pendientes de cierre. |
+| `../figuras/claude_*.png` | Ocho capturas de entrada, prompt, procesamiento, salida, modelo e interfaz. |
+| `../figuras/taiga_*.png` | Seis evidencias recuperadas del proyecto Scrum; dos copias anonimizadas. |
+| `../secciones/03_demo_recomendacion.tex` | Evidencias de la corrida y revisión posterior, diferenciadas expresamente. |
 
-## Ejecución registrada
+## Herramienta y procedimiento
 
-Claude (Anthropic), Sonnet 5.5, plan Free, modalidad Chat y esfuerzo Medio. Fecha informada: 1 de diciembre de 2026, 23:00 (Ecuador). La salida recibida contiene un guion de nueve preguntas, diez requisitos candidatos y una tabla de incertidumbres. Las capturas 01, 03, 05, 06 y 08 se muestran en la presentación. Las capturas 02, 04 y 07 complementan el registro. La salida literal no se ha corregido; el último registro de incertidumbre tiene celdas vacías. El registro de ejecución describe las comprobaciones que quedan pendientes.
+Claude (Anthropic), Sonnet 5.5, plan Free, modalidad Chat, esfuerzo Medio. Corrida conservada: 01/12/2026, 23:00 (UTC−05:00, fecha y hora informadas). Exposición en vivo: 02/12/2026 (informada por el responsable). Los datos de modelo y configuración concuerdan con la ficha de Mel y las capturas 02 y 07.
 
-## Uso de IA y revisión
+Se conservaron fragmentos anonimizados del PFC, una instrucción que limita el alcance y solicita trazabilidad, y la respuesta de nueve preguntas, diez candidatos y diez incertidumbres enumeradas. Las láminas incluyen extractos de las capturas 01, 03, 05, 06 y 08; 02, 04 y 07 complementan el registro. La atribución de las imágenes corresponde a la corrida registrada, no a una nueva ejecución en vivo cuya salida no se conserva por separado. El cotejo posterior distingue los estados de Claude (cinco respaldados, cinco incompletos) de los cuatro estados de la revisión documental posterior. Ningún candidato se considera validado por la organización.
 
-Se utilizó Claude Sonnet 5.5 para la demostración del análisis documental y ChatGPT (OpenAI) como apoyo para organizar borradores, mejorar la redacción, estructurar el prompt, preparar archivos Markdown y LaTeX y revisar la coherencia documental. La ejecución de Claude fue realizada por el responsable de la demostración. Los candidatos no se consideran validados. El cotejo independiente con el PDF original y la recomendación del componente C corresponden a una etapa posterior.
+## Evidencias recuperadas de Taiga
 
-Para regenerar la presentación desde `GA-SUM-02/`, ejecutar `tectonic --keep-logs main.tex` con los archivos del equipo actualizados. Véase el README principal para dependencias y compilación.
+Se recibieron seis capturas del proyecto SGMC el 02/12/2026. La versión de Taiga y la hora exacta de captura no aparecen en las imágenes. El material documenta el estado visible del proyecto; no sustituye el video de la exposición ni certifica la secuencia exacta presentada en vivo.
+
+| Captura en `../figuras/` | Contenido observable | Uso |
+|---|---|---|
+| `taiga_01_proyecto.png` | Proyecto SGMC, Scrum y Sprint 01. | Complementaria |
+| `taiga_02_epica.png` | EP-01 Solicitud y expediente, creada el 02/12/2026 a las 14:06 (hora visible, zona no indicada); estado Done; sin descripción ni historias relacionadas visibles. | Presentación; copia anonimizada |
+| `taiga_03_historia_usuario.png` | Historia #3 HU01Gestion crediticia, creada el 02/12/2026 a las 15:30 (hora visible, zona no indicada); descripción general, sin vínculo a épica visible. | Presentación; copia anonimizada |
+| `taiga_04_backlog.png` | Backlog sin historias sin asignar; dos historias en Sprint 01. | Presentación |
+| `taiga_05_sprint.png` | Sprint 01, 02–16/12/2026; historias #3 y #2 HU-05 — Registrar resolución del Comité. | Complementaria |
+| `taiga_06_tablero_scrum.png` | Tablero del sprint: historia #3 New, #2 Ready; 20 puntos totales, 0 completados, 0 tareas abiertas y cerradas. | Presentación |
+
+Atribución común: Taiga, versión no visible, evidencias recibidas el 02/12/2026. Las imágenes 02 y 03 ocultan únicamente el nombre visible de la cuenta y su avatar mediante recuadros opacos; los originales se mantienen fuera del repositorio. No se modificaron las fechas, títulos, estados ni resultados visibles. No consta EP-02 en estas capturas. Tampoco se acredita el vínculo de HU-05 con un requisito candidato concreto, ni su criterio de aceptación. La historia #3 tiene 20 puntos; HU-05 muestra N/E. Los puntos no equivalen a requisitos validados ni a funcionalidades desarrolladas.
+
+## Limitaciones
+
+La demostración se realizó en vivo el 2 de diciembre de 2026, según el responsable. El video de respaldo no se grabó por falta de tiempo. Se conservan la entrada, la instrucción preparada, la respuesta aportada y ocho capturas parciales asociadas a la corrida del día 1. No se dispone de la exportación completa del chat, de los ajustes de privacidad, del total de intentos, de la matriz histórica ni de las diapositivas tal como fueron expuestas. La última incertidumbre de la salida aportada tiene dos celdas vacías. No se certifica una nueva salida independiente del día 2. No hay evidencia suficiente para reconstruir los conteos de verificación, la recomendación o el cierre literales de la exposición. La matriz nueva del 02/12/2026 y la recomendación técnica derivada son aportes posteriores, no evidencias contemporáneas. El cotejo con el texto extraído del PFC confirma los pasajes relevantes, pero no demuestra por sí mismo que se revisó la privacidad antes del envío. No se publica el PDF original del PFC ni documentos de consentimiento firmados. Las capturas de Taiga son evidencias recuperadas, no un registro contemporáneo certificado del recorrido completo en vivo.
+
+## Uso de IA y responsabilidades
+
+Se utilizó Claude Sonnet 5.5 para la demostración y ChatGPT de OpenAI (GPT-6.2 en esta revisión) como apoyo para organizar y redactar borradores, revisar el prompt, mejorar redacción y ortografía, estructurar Markdown y Beamer, cotejar los localizadores y candidatos, identificar inconsistencias, organizar evidencias y preparar comprobaciones técnicas y comandos Git. El responsable aportó la salida y las capturas e informó las fechas de ejecución y exposición. La revisión posterior asistida no equivale a validación de los requisitos por la organización ni acredita la revisión humana original. La aprobación final de la documentación corresponde al equipo.
+
+Para regenerar el documento, ejecutar `tectonic --keep-logs main.tex` desde `GA-SUM-02/` después de integrar los cambios del equipo. Véase el README principal.

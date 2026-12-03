@@ -10,13 +10,13 @@
 | Esfuerzo | Medio |
 | Plan | Free |
 | Modalidad | Chat, cuenta personal sin identificación publicada |
-| Responsable | Allan Mendoza |
+| Responsable | Integrante responsable de la demostración (Allan) |
 | Artefacto | Guion de entrevista semiestructurada para P1, Comité de crédito, sesión S02 |
 | Prompt | SGMC-P1-S02-PROMPT-C2-v1 (`demo/prompt.md`) |
 
 ## Entrada y privacidad
 
-Archivo `demo/entrada/fragmentos_PFC.md`: sección 1 (p. 1), secciones 2.2 y 2.3 (p. 2), Cuadro 3/P1 (p. 9), Cuadro 4/S02 (p. 10), referencia adicional 5.3 (p. 11). Los fragmentos aportados incluyen sustituciones de nombres y ubicación, sin documentos de consentimiento firmados. La captura de entrada muestra una parte del texto anonimizado. No se dispone del PDF original para cotejar las transcripciones independientemente; la identidad exacta de todo el contenido enviado tampoco es comprobable con las capturas parciales.
+Archivo `demo/entrada/fragmentos_PFC.md`: sección 1 (p. 1), secciones 2.2 y 2.3 (p. 2), Cuadro 3/P1 (p. 9), Cuadro 4/S02 (p. 10), referencia adicional 5.3 (p. 11). Los fragmentos aportados incluyen sustituciones de nombres y ubicación, sin documentos de consentimiento firmados. La captura de entrada muestra una parte del texto anonimizado. El cotejo posterior del texto del PFC confirma los pasajes y localizadores (nota en el archivo de entrada, 02/12/2026). La identidad exacta de todo el contenido enviado no es comprobable con las capturas parciales.
 
 - Configuración de privacidad y tratamiento de datos: no consta comprobación de los ajustes de cuenta ni de las condiciones aplicables.
 - Anonimización: se conservan las marcas de sustitución de la entrada y el checklist del COMMIT 1; la revisión humana previa al envío no está documentada como concluida.
@@ -41,7 +41,7 @@ No se reconstruye la secuencia de mensajes a partir de capturas parciales. La fe
 - Contenido recibido: guion con 9 preguntas, 10 candidatos (RC-01 a RC-10) e incertidumbres numeradas del 1 al 10; son resultados reportados, no requisitos verificados.
 - Integridad de copia: se conserva byte por byte el archivo aportado, sin corrección. SHA-256: `53e9013997b30d3aa2a2e5449257c8a322a8f935bd95048773597e9fae126f6a`.
 - La última fila de incertidumbres tiene dos celdas vacías y no aparece un cierre posterior. No se completa ni se afirma que se haya comprobado el final íntegro de la respuesta en la interfaz.
-- SHA-256 de la entrada reconstruida del texto entregado: `c8bb27a80939595b9d8263596269ecf073f48523c46c6510dc21344dcc9fc1b8`. Identifica el archivo conservado, no prueba identidad byte a byte con el mensaje enviado a Claude.
+- SHA-256 de la entrada histórica, antes de añadir la nota de cotejo posterior: `c8bb27a80939595b9d8263596269ecf073f48523c46c6510dc21344dcc9fc1b8`. Identifica el archivo conservado, no prueba identidad byte a byte con el mensaje enviado a Claude.
 
 ## Evidencias de la ejecución
 
@@ -60,4 +60,4 @@ Atribución de las capturas: Claude, Sonnet 5.5, 01/12/2026 (fecha informada por
 
 ## Alcance de la revisión
 
-En este avance se documenta el procedimiento y se conservan las evidencias. El cotejo de cada requisito y la recomendación final se reservan para el COMMIT 3.
+La corrida conservada del 01/12/2026, 23:00, se distingue de la demostración en vivo del 02/12/2026 informada por el responsable. No se grabó video de respaldo por falta de tiempo. No constan la hora, nueva salida independiente, secuencia de mensajes ni matriz histórica del día 2. La matriz `demo/verificacion/matriz_verificacion.md` es una revisión documental posterior del 02/12/2026, no una reconstrucción de los conteos expuestos. La respuesta original permanece sin cambios. Las seis evidencias recuperadas de Taiga se registran en `demo/README_demo.md`; respaldan el estado visible del proyecto, no la secuencia exacta de la demostración en vivo. La configuración de privacidad del chat sigue sin confirmarse.
