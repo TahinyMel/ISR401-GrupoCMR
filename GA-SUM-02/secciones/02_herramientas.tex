@@ -1,5 +1,14 @@
 \section{Herramientas de apoyo}
 
+\begin{frame}[label=claude-instruccion]{Claude: instrucción y fuente}
+  \fontsize{20}{24}\selectfont
+  La lámina proyectada ilustró una instrucción para extraer candidatos en formato EARS de una transcripción.\par\smallskip
+  \textbf{Criterios.} Indicar el turno o la línea fuente, marcar dudas y evitar inferir reglas, tasas, plazos o estados.\par\smallskip
+  \textbf{Corrida conservada.} La entrada documentada de S02 usa fragmentos del PFC y se conserva junto con la instrucción en el repositorio.
+\end{frame}
+
+
+
 \begin{frame}[label=claude]{Claude en ingeniería de requisitos}
   \fontsize{21}{23}\selectfont
   Asistente de IA generativa desarrollado por Anthropic \cite{melClaudeLanzamiento}.\par\smallskip
@@ -12,19 +21,19 @@
   \fontsize{21}{23}\selectfont
   \textbf{Configuración.} Sonnet 5.5, plan Free, modalidad Chat y esfuerzo Medio. Ejecución del 01/12/2026 a las 23:00.\par\smallskip
   \textbf{Actividad.} Guion de entrevista semiestructurada para el Comité de crédito (P1).\par\smallskip
-  \textbf{Salida registrada.} Diez requisitos candidatos, del RC-01 al RC-10. El cotejo individual queda pendiente.
+  \textbf{Salida registrada.} Diez requisitos candidatos, del RC-01 al RC-10. El cotejo del 02/12 se documentó por separado.
 \end{frame}
 
 \begin{frame}[label=claude-madurez]{Madurez de Claude y evidencia publicada}
   \fontsize{21}{23}\selectfont
   \textbf{Producto.} Lanzado el 14/03/2023. En la fecha de la demostración llevaba casi 3 años y 9 meses \cite{melClaudeLanzamiento}.\par\smallskip
   \textbf{Modelo.} Sonnet 5.5 se anunció el 28/09/2026 \cite{melSonnet55}.\par\smallskip
-  \textbf{Investigación.} Dos revisiones describen usos y limitaciones de la IA en elicitación y análisis \cite{guia07,guia08}.
+  \textbf{Investigación.} Cheng et al. revisaron 238 estudios. Más del 90\,\% estaba en etapa temprana \cite{guia07,guia08}.
 \end{frame}
 
 \begin{frame}[label=claude-evidencia]{Claude en un experimento y en la industria}
   \fontsize{21}{23}\selectfont
-  \textbf{Experimento.} Diez modelos simularon entrevistas. Claude 3 Opus destacó al evaluar historias con criterios explícitos \cite{melQuattrocchi}.\par\smallskip
+  \textbf{Experimento.} Diez modelos generaron 13\,958 historias en entrevistas simuladas. Claude 3 Opus destacó al evaluarlas con criterios explícitos \cite{melQuattrocchi}.\par\smallskip
   \textbf{Límite.} Las historias generadas cumplieron los criterios de aceptación con menor frecuencia \cite{melQuattrocchi}.\par\smallskip
   \textbf{Uso industrial.} Wordsmith integró Claude para redactar documentos legales \cite{melWordsmith}.
 \end{frame}
@@ -44,17 +53,29 @@
 \end{frame}
 
 \begin{frame}[label=taiga]{Taiga en la gestión de requisitos}
-  \textoexposicion
-  \begin{itemize}
-    \item Registrar requisitos verificados como historias de usuario.
-    \item Agrupar por etapa y registrar prioridad y estado.
-    \item Conservar el vínculo con la fuente para revisar cambios.
-  \end{itemize}
+  \fontsize{20}{24}\selectfont
+  \textbf{Gestión.} Organiza historias, épicas, prioridades y estados en Scrum. El historial del proyecto permite revisar cambios \cite{melTaigaXamk}.\par\smallskip
+  \textbf{Madurez.} En uso desde 2014. Xamk documenta su aplicación a proyectos estudiantiles \cite{melTaigaInicio,melTaigaXamk}.\par\smallskip
+  \textbf{SGMC.} Las capturas del 02/12/2026 muestran una épica, historias y el Sprint 01. La versión de la instancia no es visible.
 \end{frame}
 
-\begin{frame}[label=comparacion]{Comparación de herramientas}
-  \textoexposicion
-  \textbf{Actividad.} Claude apoya el análisis. Taiga apoya la gestión.\par\medskip
-  \textbf{Resultado.} Claude produce borradores. Taiga organiza el backlog.\par\medskip
-  \textbf{Verificación.} En Claude, revisar la fuente. En Taiga, comprobar que el vínculo se conserve.
+\begin{frame}[label=comparacion]{Comparación de Claude y Taiga}
+  \fontsize{19}{22}\selectfont
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}@{}}
+    \textbf{Criterio} & \textbf{Claude} & \textbf{Taiga} \\ \hline
+    Actividad & Elicitación, análisis y documentación. & Backlog, épicas, prioridad y estado. \\[3pt]
+    Madurez & Desde 2023. Estudios en IR. & Desde 2014. Caso Xamk. \\[3pt]
+    Costo y licencia & Servicio propietario. Free y planes de pago \cite{melClaudePrecios}. & Código abierto. Nube y autoalojamiento \cite{melTaigaLicencia,melTaigaPrecios}. \\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}[label=comparacion-uso]{Comparación de aprendizaje y datos}
+  \fontsize{19}{22}\selectfont
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}@{}}
+    \textbf{Criterio} & \textbf{Claude} & \textbf{Taiga} \\ \hline
+    Aprendizaje & Acceso por chat. Exige instrucciones claras y revisión humana. & El tablero facilita empezar. El equipo acuerda prioridades, estados y fuentes. \\[3pt]
+    Tratamiento de datos & Servicio externo. Usar archivos anonimizados y revisar los ajustes \cite{guia09,melClaudePrivacidad}. & Servidor propio al autoalojar. En la nube se aplican las condiciones del proveedor \cite{melTaigaPrecios,melTaigaPrivacidad}. \\
+  \end{tabular}
 \end{frame}

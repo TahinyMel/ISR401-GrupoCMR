@@ -3,6 +3,7 @@
 \usepackage{lmodern}
 \usepackage{url}
 \usepackage{graphicx}
+\usepackage{array}
 \graphicspath{{figuras/}}
 
 \geometry{paperwidth=200mm,paperheight=112.5mm}
@@ -45,8 +46,8 @@
 \newcommand{\textoreferencia}{\fontsize{18.5}{20.5}\selectfont}
 
 
-\title{Técnicas de elicitación y herramientas de apoyo}
-\author{Tahiny Mel Chavarría Cuenca, Robinson y Allan}
+\title{Técnicas de elicitación y herramientas de apoyo a la IR}
+\author{Chavarría Cuenca Tahiny Mel, Robinson Espinoza Jean Pierre y Mendoza Palma Allan Jeremy}
 \institute{Ingeniería de Requerimientos (ISR-401)}
 \date{2 de diciembre de 2026}
 
@@ -62,10 +63,10 @@
   \vspace{3mm}
   {\color{AzulClaro}\rule{21mm}{1.1pt}\par}
   \vspace{4mm}
-  {\fontsize{37}{40}\selectfont\bfseries\inserttitle\par}
+  {\fontsize{32}{36}\selectfont\bfseries\inserttitle\par}
   \vspace{3mm}
   {\color{AzulClaro}\fontsize{23}{28}\selectfont Proyecto SGMC · Organización estudiada\par}
-  \vspace{7mm}
+  \vspace{4mm}
   {\fontsize{20}{25}\selectfont
     \insertauthor\par
     \insertinstitute\par
@@ -86,6 +87,13 @@
 \input{secciones/01_tecnicas}
 \input{secciones/02_herramientas}
 \input{secciones/03_demo_recomendacion}
+\begin{frame}[label=recomendacion-exposicion]{Recomendación presentada}
+  \fontsize{19}{22}\selectfont
+  Combinar entrevista y observación. Claude apoya la redacción y el análisis. Taiga organiza el backlog.\par\smallskip
+  \textbf{Razones.} El SGMC encadena seis etapas y diez partes interesadas. Quienes deciden explican criterios y quienes ejecutan rutinas muestran esperas y traspasos.\par\smallskip
+  \textbf{Control.} Cotejar cada candidato, anonimizar las entradas y conservar instrucción, salida y versión del modelo.
+\end{frame}
+
 \input{secciones/00_declaracion_ia}
 
 \section{Referencias}
