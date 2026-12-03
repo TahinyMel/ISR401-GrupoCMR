@@ -29,13 +29,13 @@ La cobertura y la calidad estilística fueron comparables en términos generales
 
 ## Aplicación en la sesión S02
 
-Los [fragmentos del PFC](../demo/entrada/fragmentos_PFC.md) sirvieron de contexto para elaborar un guion de entrevista semiestructurada para el Comité de crédito (P1). La [salida conservada](../demo/salida/salida_claude_2026-12-01.md) incluye nueve preguntas y diez requisitos candidatos, RC-01 a RC-10. El cotejo individual y la comprobación de la configuración de privacidad siguen pendientes. Las capturas conservadas son parciales.
+Los [fragmentos del PFC](../demo/entrada/fragmentos_PFC.md) sirvieron de contexto para elaborar un guion de entrevista semiestructurada para el Comité de crédito (P1). La [salida conservada](../demo/salida/salida_claude_2026-12-01.md) incluye nueve preguntas y diez requisitos candidatos, RC-01 a RC-10. El cotejo individual quedó documentado en una revisión posterior. El ajuste de privacidad sigue sin confirmarse. Las capturas conservadas son parciales.
 
 Para una próxima corrida, se deben ocultar datos identificables, trabajar con el mínimo de contexto y conservar la trazabilidad de cada candidato. El chat requiere poca configuración técnica. La dificultad de la tarea está en redactar instrucciones con alcance claro, identificar el respaldo de cada propuesta y resolver dudas con el responsable del proceso.
 
 ## Declaración de apoyo de IA en esta ficha
 
-Se usó ChatGPT mediante Codex para localizar y comparar fuentes, redactar y organizar borradores, editar LaTeX y revisar la coherencia con el registro S02. El modelo exacto de asistencia no se consigna en este registro. La comprobación de esta revisión incluyó cotejar los datos con el registro de Allan y consultar las publicaciones enlazadas. La revisión humana de requisitos de la demostración queda pendiente.
+Se usó ChatGPT mediante Codex para localizar y comparar fuentes, redactar y organizar borradores, editar LaTeX y revisar la coherencia con el registro S02. El modelo exacto de asistencia no se consigna en este registro. La comprobación de esta revisión incluyó cotejar los datos con el registro de Allan y consultar las publicaciones enlazadas. La validación de los requisitos con la organización queda pendiente.
 
 ## Lista de comprobación G1 y G2
 
@@ -52,7 +52,23 @@ La guía denomina G1 a referencias con datos incorrectos y G2 a afirmaciones sin
 | G2 | Diez candidatos respaldados por la salida conservada. | Cumplido |
 | G2 | Diferenciación entre revisión sistemática, experimento y caso industrial. | Cumplido |
 | G2 | Ajuste de privacidad aplicado en la cuenta de S02. | Pendiente |
-| G2 | Cotejo de los diez candidatos contra sus fuentes del PFC. | Pendiente |
+| G2 | Cotejo documental posterior de los diez candidatos contra sus fuentes del PFC. | Cumplido |
 | G2 | Facturación por API para la corrida S02. | No aplica |
 
 Mensaje de coordinación pendiente: «Allan, ya cotejé el modelo, plan, modalidad, esfuerzo y horario con el registro S02. ¿Puedes confirmar qué ajuste de mejora del modelo estaba activo durante la corrida, si quedó registrado?»
+
+## Ficha de Taiga y comparación
+
+| Dato | Fuente | URL o evidencia | Consulta | Alcance y estado |
+| --- | --- | --- | --- | --- |
+| Lanzamiento y madurez | Kaleidos | https://www.kaleidos.net/blog/taiga-io-went-out-of-control | 02/12/2026 | El anuncio del 2 de octubre de 2014 relata el lanzamiento de esa semana. La ficha usa el año 2014. Verificado. |
+| Uso académico y funciones | Guía de Koodariverstas, Xamk | https://xamkfi.github.io/Koodariverstas-wikiplatform/articles/General/Taiga.html | 02/12/2026 | Documenta uso en proyectos estudiantiles y explica Scrum, historias, backlog e incidencias. Verificado. |
+| Planes y despliegue | Taiga | https://taiga.io/deployment-pricing-options/ | 02/12/2026 | Lista un plan gratuito y planes de pago. Enthusiast figura a 5 EUR al mes con facturación mensual. El plan de la cuenta del equipo no consta. |
+| Licencia | Taiga-back | https://github.com/taigaio/taiga-back/blob/main/LICENSE | 02/12/2026 | El archivo de licencia de la rama principal del backend indica MPL 2.0. La ficha limita la afirmación a ese componente. Verificado. |
+| Privacidad | Taiga | https://taiga.io/privacy-policy/ | 02/12/2026 | La política contempla la divulgación de información en proyectos públicos. La visibilidad y los permisos deben comprobarse en el proyecto. Verificado como política general. |
+| Uso y versión del SGMC | Evidencias del equipo | [Inventario de capturas](../demo/README_demo.md) | 02/12/2026 | Se observan épica, historias y sprint. La versión de la instancia y el enlace individual RC–HU quedan sin acreditar. |
+| Curva de aprendizaje | Comparación operativa del equipo | [Configuración y evidencia del SGMC](../demo/README_demo.md) | 02/12/2026 | Claude exige preparar instrucciones y verificar; Taiga exige acordar cómo ordenar y seguir el trabajo. Valoración cualitativa, sin medición de tiempos. |
+
+El cotejo de Allan del 02/12/2026 es una revisión posterior. Distingue tres candidatos aceptados como borrador, tres corregidos, cero descartados y cuatro por confirmar. Los conteos históricos de la exposición siguen sin comprobarse y la revisión documental no equivale a validación con la organización.
+
+El guion previo se registra como material de preparación con apoyo de Claude. El modelo, la fecha específica y el procedimiento de revisión de ese uso preparatorio no se pueden atribuir a la corrida S02 sin evidencia adicional. El apoyo de Codex se declara para la elaboración y revisión documental de esta ficha.
