@@ -1,11 +1,46 @@
 \section{Herramientas de apoyo}
-\begin{frame}[label=claude]{Claude en el análisis de requisitos}
-  \textoexposicion
-  \begin{itemize}
-    \item Organizar notas anonimizadas y señalar ambigüedades.
-    \item Redactar requisitos candidatos con una línea de respaldo por requisito.
-    \item Revisar cada propuesta contra la fuente antes de incorporarla al backlog \cite{guia07}.
-  \end{itemize}
+
+\begin{frame}[label=claude]{Claude en ingeniería de requisitos}
+  \fontsize{21}{23}\selectfont
+  Asistente de IA generativa desarrollado por Anthropic \cite{melClaudeLanzamiento}.\par\smallskip
+  \textbf{Elicitación.} Preparar preguntas para la entrevista.\par\smallskip
+  \textbf{Análisis.} Ordenar fuentes y señalar ambigüedades.\par\smallskip
+  \textbf{Documentación.} Redactar candidatos con respaldo. El equipo los coteja antes de incorporarlos al proyecto \cite{guia07,guia08}.
+\end{frame}
+
+\begin{frame}[label=claude-s02]{Claude en la demostración S02}
+  \fontsize{21}{23}\selectfont
+  \textbf{Configuración.} Sonnet 5.5, plan Free, modalidad Chat y esfuerzo Medio. Ejecución del 01/12/2026 a las 23:00.\par\smallskip
+  \textbf{Actividad.} Guion de entrevista semiestructurada para el Comité de crédito (P1).\par\smallskip
+  \textbf{Salida registrada.} Diez requisitos candidatos, del RC-01 al RC-10. El cotejo individual queda pendiente.
+\end{frame}
+
+\begin{frame}[label=claude-madurez]{Madurez de Claude y evidencia publicada}
+  \fontsize{21}{23}\selectfont
+  \textbf{Producto.} Lanzado el 14/03/2023. En la fecha de la demostración llevaba casi 3 años y 9 meses \cite{melClaudeLanzamiento}.\par\smallskip
+  \textbf{Modelo.} Sonnet 5.5 se anunció el 28/09/2026 \cite{melSonnet55}.\par\smallskip
+  \textbf{Investigación.} Dos revisiones describen usos y limitaciones de la IA en elicitación y análisis \cite{guia07,guia08}.
+\end{frame}
+
+\begin{frame}[label=claude-evidencia]{Claude en un experimento y en la industria}
+  \fontsize{21}{23}\selectfont
+  \textbf{Experimento.} Diez modelos simularon entrevistas. Claude 3 Opus destacó al evaluar historias con criterios explícitos \cite{melQuattrocchi}.\par\smallskip
+  \textbf{Límite.} Las historias generadas cumplieron los criterios de aceptación con menor frecuencia \cite{melQuattrocchi}.\par\smallskip
+  \textbf{Uso industrial.} Wordsmith integró Claude para redactar documentos legales \cite{melWordsmith}.
+\end{frame}
+
+\begin{frame}[label=claude-acceso]{Costo y curva de aprendizaje}
+  \fontsize{21}{23}\selectfont
+  \textbf{Chat.} Free tiene límites de uso. Pro cuesta USD 20 con facturación mensual \cite{melClaudePrecios}.\par\smallskip
+  \textbf{API.} Sonnet 5.5 se cobra por tokens, con tarifas distintas para entrada y salida \cite{melClaudeApiPrecios}.\par\smallskip
+  \textbf{Práctica.} Precisar el alcance de la instrucción, adjuntar solo el contexto permitido y cotejar cada candidato con su fuente.
+\end{frame}
+
+\begin{frame}[label=claude-datos]{Privacidad de los artefactos del SGMC}
+  \fontsize{21}{23}\selectfont
+  \textbf{Chat de consumo.} Revisar el ajuste de mejora del modelo y las condiciones de retención \cite{melClaudePrivacidad}.\par\smallskip
+  \textbf{Proyecto.} Usar fragmentos anonimizados. Mantener los expedientes en el entorno autorizado \cite{guia09}.\par\smallskip
+  \textbf{Sesión S02.} El ajuste de privacidad de la cuenta quedó sin confirmar.
 \end{frame}
 
 \begin{frame}[label=taiga]{Taiga en la gestión de requisitos}
