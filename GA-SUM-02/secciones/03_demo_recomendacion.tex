@@ -1,54 +1,106 @@
 \section{Demostración y recomendación}
 
-\begin{frame}[label=demo-objetivo]{Objetivo de la demostración y artefacto}
-  \fontsize{18.5}{22}\selectfont
-  \textbf{Objetivo.} Mostrar cómo Claude apoya la elaboración de un artefacto de elicitación a partir de fragmentos anonimizados del PFC.\par\medskip
-  \textbf{Artefacto.} Guion semiestructurado para el Comité de crédito (P1/S02) y 8 a 10 requisitos candidatos con su fuente en el PFC.\par\medskip
-  \textbf{Justificación.} El encargo identifica la sección 5.3 como pendiente de guion; falta cotejar el texto y la página en TA-PFC-E1.
+\begin{frame}[label=demo-objetivo]{Demostración: Claude y el SGMC}
+  \fontsize{20}{24}\selectfont
+  \textbf{Artefacto:} guion de entrevista para el Comité de crédito (P1), sesión S02.\par\medskip
+  \textbf{Objetivo:} elaborar preguntas y requisitos candidatos a partir de fragmentos anonimizados del PFC.\par\medskip
+  \textbf{Ejecución:} Sonnet 5.5, plan Free, esfuerzo Medio; 1 de diciembre de 2026, 23:00 (Ecuador).\par\medskip
+  \textbf{Estado:} resultados preliminares, pendientes de validación.
 \end{frame}
 
-\begin{frame}[label=demo-entrada]{Entrada: fragmentos anonimizados}
-  \fontsize{18.5}{21.5}\selectfont
+\begin{frame}[label=demo-entrada]{Entrada: fragmentos del PFC}
+  \fontsize{18.5}{21}\selectfont
   \begin{columns}[T,onlytextwidth]
-    \begin{column}{0.49\textwidth}
-      \textbf{Fuentes}
-      \begin{itemize}
-        \item Sección 1: problema.
-        \item Sección 2.2: objetivos.
-        \item Sección 2.3: alcance, exclusiones y restricciones.
-        \item Cuadro 3: P1.
-        \item Cuadro 4: S02.
-      \end{itemize}
+    \begin{column}{0.34\textwidth}
+      \raggedright
+      Problema y objetivos (pp. 1--2). Alcance y restricciones (p. 2). P1/S02 (pp. 9--10).
+      \par\medskip
+      \textbf{Extracto de evidencia.}
     \end{column}
-    \begin{column}{0.49\textwidth}
-      \textbf{Protección}
-      \begin{itemize}
-        \item Solo roles y códigos P1/P3.
-        \item Organización: «organización estudiada».
-        \item Excluir nombres, cédulas, montos y contactos.
-        \item Excluir consentimientos firmados.
-      \end{itemize}
+    \begin{column}{0.64\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=56mm,keepaspectratio]{figuras/claude_01_entrada_anonimizada.png}
     \end{column}
   \end{columns}
   \vspace{1mm}
-  \textbf{Fuente no disponible:} TA-PFC-E1; páginas sin verificar.
+  {\fontsize{18}{20}\selectfont Fuente: Claude, Sonnet 5.5, 01/12/2026 (fecha registrada).}
 \end{frame}
 
-\begin{frame}[label=demo-proceso]{Proceso: prompt utilizado}
-  \fontsize{18.5}{21.5}\selectfont
-  \textbf{Prompt preparado para Claude}\par
-  Analiza solo los fragmentos anonimizados del TA-PFC-E1. Genera un guion semiestructurado para P1 (Comité de crédito, S02) y 8 a 10 requisitos candidatos. Cada requisito debe incluir ID, enunciado y «Fuente en el PFC» (sección o cuadro y página exactos). No inventes datos, reglas ni páginas; si falta respaldo, escribe «no especificado en el PFC». Distingue hecho, inferencia y propuesta. Respeta alcance, exclusiones y restricciones. Excluye nombres, cédulas, montos, contactos y consentimientos. No declares los candidatos validados.
+\begin{frame}[label=demo-proceso]{Proceso: instrucción a Claude}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.34\textwidth}
+      \raggedright
+      Entrada exclusiva, fuentes por candidato y exclusiones del alcance. Sin reglas crediticias inventadas.
+      \par\medskip
+      \textbf{Extracto de evidencia.}
+    \end{column}
+    \begin{column}{0.64\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=56mm,keepaspectratio]{figuras/claude_03_prompt.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Claude, Sonnet 5.5, 01/12/2026 (fecha registrada).}
 \end{frame}
 
-\begin{frame}[label=demo-salida]{Salida: productos esperados}
-  \fontsize{18.5}{22}\selectfont
-  \textbf{A. Guion.} Preguntas semiestructuradas para la sesión P1/S02, derivadas de las fuentes suministradas.\par\medskip
-  \textbf{B. Requisitos.} Lista de 8 a 10 candidatos; cada uno conservará el campo «Fuente en el PFC».\par\medskip
-  \textbf{Evidencia real.} Captura de Claude: pendiente de incorporar.\par
-  Versión: pendiente. Fecha: pendiente.\par\medskip
-  \textbf{Estado:} Claude todavía no se ha ejecutado; no se atribuye ninguna salida a la herramienta.
+\begin{frame}[label=demo-salida-guion]{Salida A: guion de entrevista}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.34\textwidth}
+      \raggedright
+      Objetivo de S02, nueve preguntas, repreguntas e intención. Fuentes documentales por pregunta.
+      \par\medskip
+      \textbf{Extracto de evidencia.}
+    \end{column}
+    \begin{column}{0.64\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=56mm,keepaspectratio]{figuras/claude_05_guion.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Claude, Sonnet 5.5, 01/12/2026 (fecha registrada).}
 \end{frame}
 
+\begin{frame}[label=demo-salida-requisitos]{Salida B: requisitos candidatos}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.34\textwidth}
+      \raggedright
+      Diez candidatos (RC-01 a RC-10). Incluyen fuente, estado y observaciones. No validados.
+      \par\medskip
+      \textbf{Extracto de evidencia.}
+    \end{column}
+    \begin{column}{0.64\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=56mm,keepaspectratio]{figuras/claude_06_requisitos.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Claude, Sonnet 5.5, 01/12/2026 (fecha registrada).}
+\end{frame}
+
+\begin{frame}[label=demo-salida-dudas]{Salida C: incertidumbres}
+  \fontsize{18.5}{21}\selectfont
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.34\textwidth}
+      \raggedright
+      Vacíos sobre estados, reglas de evaluación, excepciones y permisos. Pendientes de aclaración.
+      \par\medskip
+      \textbf{Extracto de evidencia.}
+    \end{column}
+    \begin{column}{0.64\textwidth}
+      \centering
+      \includegraphics[width=\linewidth,height=56mm,keepaspectratio]{figuras/claude_08_dudas.png}
+    \end{column}
+  \end{columns}
+  \vspace{1mm}
+  {\fontsize{18}{20}\selectfont Fuente: Claude, Sonnet 5.5, 01/12/2026 (fecha registrada).}
+\end{frame}
+
+% Marcos provisionales del COMMIT 1, conservados sin activar.
+% Actualizar y habilitar exclusivamente en el COMMIT 3.
+\iffalse
 \begin{frame}[label=demo-verificacion]{Verificación contra las fuentes del PFC}
   \fontsize{18.5}{21.5}\selectfont
   \begin{enumerate}
@@ -76,3 +128,5 @@
   \textbf{Mitigación.} Exigir una fuente exacta por requisito; contrastarla con el PDF; descartar lo no respaldado o marcarlo «no especificado en el PFC»; y someter el guion a revisión humana antes de utilizarlo.\par\medskip
   \textbf{Evidencia.} Conservar captura real con herramienta, versión y fecha, más la matriz de verificación.
 \end{frame}
+
+\fi

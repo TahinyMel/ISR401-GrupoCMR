@@ -1,87 +1,108 @@
-# Fragmentos del TA-PFC-E1 para la entrada de Claude
+# Fragmentos anonimizados del TA-PFC-E1 para la entrada de Claude
 
-## Estado de extracción documental
-
-**Estado: BLOQUEADO POR FALTA DE ACCESO AL DOCUMENTO FUENTE.** En los archivos disponibles en esta conversación, en la Biblioteca consultada y en el árbol público del repositorio del grupo consultado no se localizó el PDF `TA-PFC-E1`. Por esta razón no es posible copiar literalmente los fragmentos, determinar sus páginas reales ni aplicar sustituciones sobre el texto original.
-
-No se utiliza como sustituto la descripción del PFC incluida en el encargo: esa descripción permite identificar las ubicaciones requeridas, pero no constituye una transcripción del documento. Las etiquetas `ORIGINAL` y `ANONIMIZADO` se incluyen para distinguir el tipo de contenido; no significan que la extracción o la anonimización ya se hayan ejecutado.
-
-**Regla para completar este archivo:** cuando se disponga del PDF, transcribir solo el texto pertinente sin corregir su redacción, registrar la página impresa y la página PDF si difieren, y generar la versión anonimizada en una columna separada. No publicar el archivo hasta completar la revisión del checklist de anonimización.
-
-El encargo identifica a P1 como Comité de crédito y menciona los códigos P1/P3 para anonimizar participantes. No se dispone del texto de la fila P3 del Cuadro 3; por tanto, el rol de P3 queda sin verificar y no se le asigna uno por inferencia. La fila P3 deberá consultarse en el PDF si su rol resulta necesario para la entrada o la defensa.
+**Fuente:** TA-PFC-E1, Proyecto Fin de Curso, SGMC (PDF `PFC_de_mel.pdf`).
+**Estado:** transcripción literal con anonimización aplicada. Pendiente de revisión humana antes de enviarse.
+**Convención de páginas:** en este PDF la página impresa coincide con la página del archivo PDF.
+**Marcas de anonimización:** `«organización estudiada»` y `[... SUPRIMIDO]` indican texto sustituido respecto del original. El resto se transcribe sin corregir la redacción.
 
 ---
 
-## 1. Sección 1: problema
+## Fragmento 1. Sección 1: Organización y problema (p. 1)
 
-- **Ubicación requerida:** sección 1 del TA-PFC-E1.
-- **Página impresa:** no verificable sin el PDF.
-- **Página del archivo PDF:** no verificable sin el PDF.
-- **ORIGINAL:** no transcrito. El documento fuente no está disponible para consulta.
-- **ANONIMIZADO:** no generado. No es posible determinar qué nombres, datos organizacionales o identificadores aparecen en el fragmento original.
-- **Uso en la demostración:** aportar el contexto del problema que debe orientar las preguntas de la entrevista y evitar que Claude invente necesidades ajenas al proyecto.
+**Localizador:** TA-PFC-E1, sección 1, p. 1.
 
-## 2. Sección 2.2: objetivos de negocio
+> **1. Organización y problema**
+>
+> **Organización.** La organización estudiada es la «organización estudiada» [NOMBRE Y UBICACIÓN SUPRIMIDOS]. El estudio abarca la solicitud, evaluación, aprobación, desembolso, cobranza y seguimiento de microcréditos, según la identificación y el propósito del estudio consignados en el consentimiento informado.
+>
+> **Problema acordado.** El problema que se propone atender es la dificultad para consultar el estado de una solicitud de microcrédito y reconstruir su historial a medida que intervienen distintas áreas. El analista revisa el expediente y emite un informe, el Comité de crédito registra su resolución y Tesorería confirma el desembolso. Durante el seguimiento, los pagos informados deben asociarse con el crédito correspondiente.
+>
+> Cuando la documentación, las decisiones y las confirmaciones no se pueden consultar conjuntamente, resulta difícil identificar qué información falta, quién debe realizar la siguiente acción y qué operaciones ya se efectuaron. Esto puede ocasionar consultas repetidas entre áreas, demoras al informar al solicitante y dificultades para verificar los pagos o reconstruir una operación durante una auditoría.
+>
+> El SGMC busca atender este problema mediante un expediente único por solicitud, con un historial de estados, decisiones, desembolsos confirmados y pagos registrados. El personal autorizado conservará la responsabilidad de evaluar y resolver las solicitudes y ejecutar las operaciones financieras por los canales de la organización.
+>
+> **Respaldo.** El formulario de consentimiento informado del proyecto PFC-ISR401-SGMC-A03, versión 1.0 del 21 de noviembre de 2026, identifica a la «organización estudiada» [NOMBRE SUPRIMIDO] como la organización estudiada y describe el proceso de microcrédito objeto de la entrevista. El consentimiento respalda la participación voluntaria. La copia firmada se custodia en la carpeta institucional privada.
+>
+> Para respaldar el problema descrito, queda por vincular el pasaje correspondiente del registro de la entrevista. La carta de aceptación de la organización y el registro del primer contacto se identifican en el evidencias/MANIFIESTO.md cuando estén documentados.
 
-- **Ubicación requerida:** sección 2.2 del TA-PFC-E1.
-- **Página impresa:** no verificable sin el PDF.
-- **Página del archivo PDF:** no verificable sin el PDF.
-- **ORIGINAL:** no transcrito. El documento fuente no está disponible para consulta.
-- **ANONIMIZADO:** no generado. Los objetivos deben conservarse semánticamente; solo se sustituirán datos identificables que efectivamente aparezcan.
-- **Uso en la demostración:** proporcionar el vínculo entre las preguntas de entrevista, las metas del negocio y los requisitos candidatos.
+---
 
-## 3. Sección 2.3: alcance, exclusiones y restricciones
+## Fragmento 2. Sección 2.2: Objetivos de negocio (p. 2)
 
-- **Ubicación requerida:** sección 2.3 del TA-PFC-E1.
-- **Página impresa:** no verificable sin el PDF.
-- **Página del archivo PDF:** no verificable sin el PDF.
-- **ORIGINAL:** no transcrito. El documento fuente no está disponible para consulta.
-- **ANONIMIZADO:** no generado. No se puede determinar qué nombres o datos deben sustituirse ni transcribir fielmente las fronteras del proyecto.
-- **Uso en la demostración:** delimitar las preguntas y evitar que Claude proponga requisitos fuera del alcance o contrarios a las restricciones del SGMC.
+**Localizador:** TA-PFC-E1, sección 2.2, p. 2.
 
-## 4. Cuadro 3: fila P1
+> **2.2. Objetivos de negocio**
+>
+> Las metas se proponen para el piloto. La organización deberá validar su viabilidad y el equipo deberá levantar la línea base antes de medir el cambio.
+>
+> 1. **Reducir el tiempo de tramitación.** Reducir en un 20 % la mediana de días hábiles entre la recepción de una solicitud completa y la comunicación de su decisión al finalizar el tercer mes del piloto. Comparar las fechas de recepción y comunicación con las del período de línea base.
+> 2. **Reducir las devoluciones por información incompleta.** Reducir en un 25 % la proporción de solicitudes ingresadas que se devuelven al menos una vez por datos o documentos faltantes durante el tercer mes del piloto, respecto a la línea base. Verificar el cambio con el motivo registrado para cada devolución.
+> 3. **Mejorar la trazabilidad de los pagos.** Lograr que al menos el 95 % de los pagos registrados durante el tercer mes del piloto estén asociados al crédito correspondiente y cuenten con fecha, monto y referencia a un comprobante. Verificarlo mediante una revisión de los registros de pago del período.
 
-- **Ubicación requerida:** Cuadro 3, fila identificada como P1.
-- **Página impresa:** no verificable sin el PDF.
-- **Página del archivo PDF:** no verificable sin el PDF.
-- **ORIGINAL:** no transcrito. El documento fuente no está disponible para consulta.
-- **ANONIMIZADO:** no generado. El encargo identifica P1 como el Comité de crédito; esa identificación debe cotejarse con la fila original antes de considerarla una transcripción verificada.
-- **Uso en la demostración:** establecer el rol, la necesidad y la información del interesado que efectivamente consten en la fila P1.
+---
 
-## 5. Cuadro 4: sesión S02
+## Fragmento 3. Sección 2.3: Alcance y restricciones (p. 2)
 
-- **Ubicación requerida:** Cuadro 4, sesión S02.
-- **Página impresa:** no verificable sin el PDF.
-- **Página del archivo PDF:** no verificable sin el PDF.
-- **ORIGINAL:** no transcrito. El documento fuente no está disponible para consulta.
-- **ANONIMIZADO:** no generado. El encargo relaciona la sesión S02 con P1/Comité de crédito; los demás campos de la sesión no se presumen ni se completan.
-- **Uso en la demostración:** identificar el contexto de la sesión de elicitación y orientar el guion al interesado y al propósito documentados.
+**Localizador:** TA-PFC-E1, sección 2.3, p. 2.
 
-## Referencia adicional para justificar la selección
+> **2.3. Alcance y restricciones**
+>
+> **Incluye.** Registrar solicitudes y sus documentos, revisar si la información está completa, registrar devoluciones y consultar el estado del trámite. Durante la evaluación, el personal autorizado documentará la decisión y las condiciones aprobadas. Para los créditos formalizados, se registrará la confirmación del desembolso, el calendario de cuotas validado, los pagos informados y el cierre de la obligación. El historial identificará la fecha, el rol responsable y el motivo de los cambios de estado.
+>
+> **Excluye.** La aprobación automática, la ejecución de desembolsos o cobros, la contabilidad general y la integración automática con bancos o burós de crédito quedan fuera del alcance propuesto. El alcance contempla el registro de operaciones realizadas por los canales autorizados de la organización.
+>
+> **Restricciones.** La decisión crediticia corresponde al personal autorizado. Las reglas de evaluación, los estados del trámite y el cálculo o aplicación de cuotas y pagos requieren confirmación de la organización antes de su incorporación al sistema. El acceso a expedientes y comprobantes se limitará a los roles autorizados. El repositorio público solo incluirá evidencias anonimizadas y el manifiesto.
 
-La sección 5.3 se menciona en el encargo como el lugar donde el PFC deja pendiente el guion de entrevista. No forma parte de los cinco fragmentos de entrada enumerados, pero debe cotejarse en el PDF para respaldar la justificación de la demostración.
+---
 
-- **Ubicación:** sección 5.3 del TA-PFC-E1.
-- **Página impresa y página PDF:** no verificables sin el documento.
-- **ORIGINAL:** no transcrito.
-- **ANONIMIZADO:** no generado.
+## Fragmento 4. Cuadro 3: fila P1 (p. 9)
+
+**Localizador:** TA-PFC-E1, Cuadro 3 «Técnicas de elicitación y justificación por rol», fila P1, p. 9.
+
+| ID | Rol y técnica | Información buscada y justificación | Instrumento |
+|---|---|---|---|
+| P1 | Comité de crédito. Entrevista semiestructurada. | Identificar qué información utiliza para resolver una solicitud, cómo registra la decisión y cómo trata las excepciones. La entrevista permite preguntar por el fundamento de esas decisiones a quien las emite. | Guion de entrevista. |
+
+---
+
+## Fragmento 5. Cuadro 4: sesión S02 (p. 10)
+
+**Localizador:** TA-PFC-E1, Cuadro 4 «Cronograma propuesto de sesiones de elicitación», sesión S02, p. 10.
+
+| Sesión / duración | Rol convocado | Técnica e instrumento | Objetivo de la sesión | A cargo |
+|---|---|---|---|---|
+| S02. Sem. 6, 30 min | P1. Comité de crédito | Entrevista semiestructurada con el guion de entrevista. | Revisar qué información recibe el Comité, qué criterios utiliza para resolver y cómo se documentan la decisión y sus excepciones. | [NOMBRE DE INTEGRANTE DEL EQUIPO SUPRIMIDO] |
+
+---
+
+## Referencia adicional. Sección 5.3: Instrumentos (p. 11)
+
+**Localizador:** TA-PFC-E1, sección 5.3, p. 11. Respalda que el guion de entrevista está pendiente.
+
+> **5.3. Instrumentos**
+>
+> Guion de entrevista: [Pendiente: confirmar que el documento de preguntas existente constituye el guion completo e indicar su ruta definitiva].
 
 ---
 
 ## Tabla de cambios de anonimización
 
-**Importante:** los siguientes son cambios previstos para aplicar únicamente si el elemento aparece en los fragmentos originales. No se afirma que ya se hayan aplicado, porque el PDF no está disponible.
-
-| Elemento original | Sustitución prevista | Motivo y estado |
+| Ubicación | Elemento original (no transcrito) | Sustitución aplicada |
 |---|---|---|
-| Nombre de la organización | `organización estudiada` | Evitar identificar a la entidad. Sustitución prevista; nombre original no verificable. |
-| Nombre de una persona participante | Rol y código correspondiente, por ejemplo `P1` o `P3` | Conservar la trazabilidad por interesado sin publicar nombres. Sustitución prevista; presencia de nombres no verificable. |
-| Número de cédula u otro identificador personal | `[DATO SUPRIMIDO]` | Evitar exposición de identificadores. No se comprobaron apariciones. |
-| Monto, saldo, cuota u otro valor financiero | `[DATO FINANCIERO SUPRIMIDO]` | Excluir montos de la entrada, conforme a la regla del encargo. No se comprobaron apariciones. |
-| Teléfono, correo, dirección u otro dato de contacto | `[DATO DE CONTACTO SUPRIMIDO]` | Evitar contacto o reidentificación. No se comprobaron apariciones. |
-| Firma, imagen, nombre o dato del consentimiento informado firmado | Eliminar el elemento; no incorporarlo a la entrada | El consentimiento firmado no es necesario para generar el guion y no debe publicarse. No se comprobó su presencia en el PFC. |
-| Metadatos que identifiquen a una persona u organización | Eliminar o reemplazar los campos identificables en una copia de publicación | Evitar identificación indirecta. No se inspeccionaron metadatos del PDF fuente. |
+| Fragmento 1, «Organización» (p. 1) | Nombre de la organización, localidad y provincia | `«organización estudiada» [NOMBRE Y UBICACIÓN SUPRIMIDOS]` |
+| Fragmento 1, «Respaldo» (p. 1) | Nombre de la organización | `«organización estudiada» [NOMBRE SUPRIMIDO]` |
+| Fragmento 5, columna «A cargo» (p. 10) | Nombre de pila de un integrante del equipo | `[NOMBRE DE INTEGRANTE DEL EQUIPO SUPRIMIDO]` |
 
-## Condición para declarar lista la entrada
+## Verificaciones realizadas
 
-Este archivo **no está listo para enviarse a Claude ni para publicarse como extracción literal del PFC**. Antes deben obtenerse el PDF TA-PFC-E1, verificarse las cinco ubicaciones y sus páginas, transcribirse los originales, aplicar las sustituciones reales y completar `checklist_anonimizacion.md`. Hasta entonces, el estado correcto es «extracción documental pendiente».
+- **Fragmentos 2, 3, 4 y la sección 5.3:** no contienen nombres, cédulas, contactos, firmas ni montos financieros. Se transcriben sin cambios.
+- **Porcentajes de la sección 2.2 (20 %, 25 %, 95 %):** son metas del piloto, no montos financieros. Se conservan.
+- **Consentimiento firmado, portada, secciones 7.1 a 7.4 y anexo:** no se incluyen en este archivo.
+- **P1** consta en el Cuadro 3 y en el Cuadro 4 como Comité de crédito, lo que coincide con el encargo.
+
+## Observaciones para la revisión humana
+
+1. El código del consentimiento aparece como `PFC-ISR401-SGMC-A03` en la sección 1, mientras que el formulario anexo usa `PFC-ISR401-SIGLAS-A03`. No se corrigió.
+2. La sección 1 declara que falta vincular el pasaje del registro de la entrevista que respalda el problema.
+3. La sección 5.3 declara el guion de entrevista como pendiente.
+4. Antes de enviar, confirmar que no queden nombres de personas, de la organización ni de su ubicación en este archivo.
